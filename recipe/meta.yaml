@@ -3,7 +3,7 @@
 
 package:
   name: r-trend
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9924603a6622e6c6c16768c463762b5a2b12f821af0a6cdf47f8d2f91ec14cb9
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
